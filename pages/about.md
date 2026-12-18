@@ -12,10 +12,8 @@ Before this, I worked on large-scale machine learning and statistical modeling a
 
 My current interests include:
 
-* 3D vision and geometric deep learning
-* Generative models for structured physical objects
-* Inverse problems and quantifying uncertainty
 * AI4Science (weather, health, biology)
+* Improving healthcare and education using AI
 * Reliable evaluation and deployment of ML systems
 
 If you are interested in chatting about any of these areas, feel free to drop me a line at $firstname.$lastname at google's famous email service. 
